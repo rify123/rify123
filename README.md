@@ -12,7 +12,9 @@
 ![Projects](https://img.shields.io/badge/PROJECTS-FOUR-2563EB?style=for-the-badge)
 ![Barcelona](https://img.shields.io/badge/LOCATION-BARCELONA-475569?style=for-the-badge)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aziz-arbiine) [![Repositories](https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github)](https://github.com/rify123?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aziz-arbiine) [![Repositories](https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github)](https://github.com/rify123?tab=repositories) [![Portfolio](https://img.shields.io/badge/WEB-Professional%20portfolio-0891B2?style=for-the-badge)](https://rify123.github.io/)
+
+![Profile views](https://komarev.com/ghpvc/?username=rify123&color=0891b2&style=flat-square&label=Profile+views)
 
 </div>
 
@@ -46,7 +48,7 @@ IT professional focused on resilient infrastructure, secure operations, IT manag
 <h3>💼 JobHunter Pro</h3>
 <p><a href="https://github.com/rify123/JobHunter-Pro"><img src="https://img.shields.io/badge/WINDOWS-JOB%20SEARCH%20%26%20ATS-2563EB?style=for-the-badge" alt="Windows Job Search and ATS"></a></p>
 <p>Búsqueda de empleo en España, filtros avanzados, mapa de ofertas y adaptación de CV con 12 plantillas ATS.</p>
-<p><img src="https://img.shields.io/badge/License-Free%20application-059669?style=flat-square" alt="Free application"></p>
+<p><img src="https://img.shields.io/badge/Access-Free%20application-059669?style=flat-square" alt="Free application"></p>
 <a href="https://github.com/rify123/JobHunter-Pro">Explorar repositorio →</a>
 </td>
 <td width="50%" valign="top">
@@ -106,7 +108,7 @@ IT professional focused on resilient infrastructure, secure operations, IT manag
 
 [![GitHub stats](https://github-readme-stats.vercel.app/api?username=rify123&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/rify123)
 
-[![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=rify123&theme=tokyo-night&hide_border=true)](https://github.com/rify123)
+[Ver el gráfico de contribuciones nativo de GitHub](https://github.com/rify123#js-contribution-activity)
 
 [![Public repos](https://img.shields.io/badge/View-Public%20repositories-0891B2?style=for-the-badge&logo=github)](https://github.com/rify123?tab=repositories)
 
