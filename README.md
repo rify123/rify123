@@ -8,7 +8,7 @@
 
 **Senior IT Systems Engineer · IT Manager**
 
-![Experience](https://img.shields.io/badge/EXPERIENCE-16%2B%20YEARS-0891B2?style=for-the-badge)
+![Experience](https://img.shields.io/badge/EXPERIENCE-17%2B%20YEARS-0891B2?style=for-the-badge)
 ![Projects](https://img.shields.io/badge/PROJECTS-FOUR-2563EB?style=for-the-badge)
 ![Barcelona](https://img.shields.io/badge/LOCATION-BARCELONA-475569?style=for-the-badge)
 
@@ -20,7 +20,7 @@
 
 ## 👋 Sobre mí | About me
 
-Profesional IT con más de **16 años de experiencia** diseñando, administrando y evolucionando sistemas e infraestructuras on-premise, cloud e híbridas. Combino liderazgo técnico y operativo con redes, identidad, seguridad, virtualización, continuidad de negocio y desarrollo de soluciones que simplifican la gestión IT.
+Profesional IT con más de **17 años de experiencia** diseñando, administrando y evolucionando sistemas e infraestructuras on-premise, cloud e híbridas. Combino liderazgo técnico y operativo con redes, identidad, seguridad, virtualización, continuidad de negocio y desarrollo de soluciones que simplifican la gestión IT.
 
 IT professional focused on resilient infrastructure, secure operations, IT management, and practical automation. I build tools that address real-world challenges for IT teams.
 
