@@ -4,15 +4,13 @@
 
 [![AA IT](https://img.shields.io/badge/AA%20%7C%20IT-Engineering-0891B2?style=for-the-badge)](https://github.com/rify123)
 
-**IT Manager | Infrastructure & Operations**
-
-**IT Manager · Senior Systems Administrator**
+**IT Manager · Senior Systems Administrator | Infrastructure & Operations**
 
 ![Experience](https://img.shields.io/badge/EXPERIENCE-19%2B%20YEARS-0891B2?style=for-the-badge)
 ![Projects](https://img.shields.io/badge/PROJECTS-FOUR-2563EB?style=for-the-badge)
 ![Barcelona](https://img.shields.io/badge/LOCATION-BARCELONA-475569?style=for-the-badge)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aziz-arbiine) [![Repositories](https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github)](https://github.com/rify123?tab=repositories) [![Portfolio](https://img.shields.io/badge/WEB-Professional%20portfolio-0891B2?style=for-the-badge)](https://rify123.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aziz-arbiine) [![Repositories](https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github)](https://github.com/rify123?tab=repositories) [![Portfolio](https://img.shields.io/badge/WEB-Professional%20portfolio-0891B2?style=for-the-badge)](https://rify123.github.io/) [![CV](https://img.shields.io/badge/CV-Ver%20perfil%20y%20descarga-147DDF?style=for-the-badge&logo=readthedocs&logoColor=white)](https://rify123.github.io/#experiencia)
 
 ![Profile views](https://komarev.com/ghpvc/?username=rify123&color=0891b2&style=flat-square&label=Profile+views)
 
@@ -31,14 +29,14 @@ IT professional focused on resilient infrastructure, secure operations, IT manag
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>🌐 AutoMap-IT</h3>
+<h3><img src="assets/projects/automap.webp" width="32" height="32" alt="" align="absmiddle"> AutoMap-IT</h3>
 <p><a href="https://github.com/rify123/AutoMap-IT"><img src="https://img.shields.io/badge/NETWORK-DISCOVERY-0891B2?style=for-the-badge&logo=databricks&logoColor=white" alt="Network Discovery"></a></p>
 <p>Visibilidad y descubrimiento de infraestructura IT sin documentación, con identificación de dispositivos y mapas de red.</p>
 <p><img src="https://img.shields.io/github/stars/rify123/AutoMap-IT?style=flat-square&color=0891B2" alt="Stars"> <img src="https://img.shields.io/github/forks/rify123/AutoMap-IT?style=flat-square" alt="Forks"></p>
 <a href="https://github.com/rify123/AutoMap-IT">Explorar repositorio →</a>
 </td>
 <td width="50%" valign="top">
-<h3>🔐 Portal de Administración AD 2.0</h3>
+<h3><img src="assets/projects/ad.webp" width="32" height="32" alt="" align="absmiddle"> Portal de Administración AD 2.0</h3>
 <p><a href="https://github.com/rify123/Portal-de-Administraci-n-AD-Versi-n-2.0"><img src="https://img.shields.io/badge/IDENTITY-ADMINISTRATION-7C3AED?style=for-the-badge&logo=powershell" alt="Identity Administration"></a></p>
 <p>Usuarios, grupos, auditoría de políticas y avisos de contraseñas próximas a caducar.</p>
 <p><img src="https://img.shields.io/github/stars/rify123/Portal-de-Administraci-n-AD-Versi-n-2.0?style=flat-square&color=7C3AED" alt="Stars"> <img src="https://img.shields.io/github/forks/rify123/Portal-de-Administraci-n-AD-Versi-n-2.0?style=flat-square" alt="Forks"></p>
@@ -47,14 +45,14 @@ IT professional focused on resilient infrastructure, secure operations, IT manag
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3>💼 JobHunter Pro</h3>
+<h3><img src="assets/projects/jobhunter.webp" width="32" height="32" alt="" align="absmiddle"> JobHunter Pro</h3>
 <p><a href="https://github.com/rify123/JobHunter-Pro"><img src="https://img.shields.io/badge/WINDOWS-JOB%20SEARCH%20%26%20ATS-2563EB?style=for-the-badge" alt="Windows Job Search and ATS"></a></p>
 <p>Búsqueda de empleo en España, filtros avanzados, mapa de ofertas y adaptación de CV con 12 plantillas ATS.</p>
 <p><img src="https://img.shields.io/badge/Access-Free%20application-059669?style=flat-square" alt="Free application"></p>
 <a href="https://github.com/rify123/JobHunter-Pro">Explorar repositorio →</a>
 </td>
 <td width="50%" valign="top">
-<h3>🖥️ InfraSight</h3>
+<h3><img src="assets/projects/infrasight.webp" width="32" height="32" alt="" align="absmiddle"> InfraSight</h3>
 <p><img src="https://img.shields.io/badge/IT-INFRASTRUCTURE%20PLATFORM-059669?style=for-the-badge" alt="Infrastructure Platform"></p>
 <p>Gestión de infraestructura, inventario, monitorización, alertas e integración ITSM.</p>
 <p><img src="https://img.shields.io/badge/Status-In%20development-F59E0B?style=flat-square" alt="In development"></p>
@@ -95,11 +93,15 @@ IT professional focused on resilient infrastructure, secure operations, IT manag
 
 ## 🎓 Certificaciones y formación | Credentials
 
-- **D-Link** — Solutions Certified – Switching.
-- **Cisco Networking Academy** — Endpoint Security; Introduction to Cybersecurity.
-- **OpenAI Academy** — Apply AI at Work – Pathway Completion.
-- **Claude Academy** — AI Fluency: Framework and Foundations.
-- **CIPSA** — Diploma en Lenguaje de Programación Visual Basic.
+| Entidad | Certificación / formación |
+| :--- | :--- |
+| <img src="assets/credentials/d-link.png" width="26" alt="" align="absmiddle"> **D-Link** | Solutions Certified – Switching |
+| <img src="assets/credentials/cisco.png" width="26" alt="" align="absmiddle"> **Cisco Networking Academy** | Endpoint Security · Introduction to Cybersecurity |
+| <img src="assets/credentials/openai-academy.png" width="26" alt="" align="absmiddle"> **OpenAI Academy** | Apply AI at Work – Pathway Completion |
+| **Claude Academy** | AI Fluency: Framework and Foundations |
+| <img src="assets/credentials/cipsa.png" width="26" alt="" align="absmiddle"> **CIPSA** | Diploma en Lenguaje de Programación Visual Basic |
+
+[Ver certificaciones y formación completa →](https://rify123.github.io/#certificaciones)
 
 ## 🧭 Mi enfoque | Professional focus
 
@@ -126,7 +128,7 @@ IT professional focused on resilient infrastructure, secure operations, IT manag
 
 ## 🤝 Contacto | Let's connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aziz%20Arbiine-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aziz-arbiine)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aziz%20Arbiine-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aziz-arbiine) [![Portfolio](https://img.shields.io/badge/WEB-Portfolio%20profesional-0891B2?style=for-the-badge)](https://rify123.github.io/) [![CV](https://img.shields.io/badge/CV-Descarga%20en%20mi%20web-147DDF?style=for-the-badge)](https://rify123.github.io/#experiencia)
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:21C7D9,100:36B2F2&height=65&section=footer" alt="" />
 
