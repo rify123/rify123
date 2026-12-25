@@ -1,122 +1,108 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:08111F,50:163B59,100:0891B2&height=210&section=header&text=AZIZ%20ARBIINE&fontColor=FFFFFF&fontSize=33&animation=fadeIn&desc=IT%20INFRASTRUCTURE%20%20%7C%20%20CLOUD%20%20%7C%20%20SECURITY&descSize=15&descAlignY=72" alt="Aziz Arbiine — Infrastructure, Cloud and Security" />
+<img src="assets/banner-light.webp" width="100%" alt="Aziz Arbiine — IT Manager | Senior Systems Administrator">
 
-[![AA IT](https://img.shields.io/badge/AA%20%7C%20IT-Engineering-0891B2?style=for-the-badge)](https://github.com/rify123)
+**Más de 19 años de experiencia en infraestructuras IT | Barcelona, España**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1600&color=22D3EE&center=true&vCenter=true&width=660&lines=Senior+IT+Systems+Engineer;IT+Manager+%7C+Infrastructure+%26+Operations;Cloud+%7C+Networking+%7C+Cybersecurity;Building+tools+for+real-world+IT)](https://github.com/rify123)
-
-**Senior IT Systems Engineer · IT Manager**
-
-![Experience](https://img.shields.io/badge/EXPERIENCE-17%2B%20YEARS-0891B2?style=for-the-badge)
-![Projects](https://img.shields.io/badge/PROJECTS-FOUR-2563EB?style=for-the-badge)
-![Barcelona](https://img.shields.io/badge/LOCATION-BARCELONA-475569?style=for-the-badge)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aziz-arbiine) [![Repositories](https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github)](https://github.com/rify123?tab=repositories) [![Portfolio](https://img.shields.io/badge/WEB-Professional%20portfolio-0891B2?style=for-the-badge)](https://rify123.github.io/)
-
-![Profile views](https://komarev.com/ghpvc/?username=rify123&color=0891b2&style=flat-square&label=Profile+views)
+[![Portfolio profesional](https://img.shields.io/badge/Portfolio_profesional-147DDF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rify123.github.io/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aziz-arbiine) [![Repositorios](https://img.shields.io/badge/Repositorios-007DA5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rify123?tab=repositories)
 
 </div>
 
-## 👋 Sobre mí | About me
-
-Profesional IT con más de **17 años de experiencia** diseñando, administrando y evolucionando sistemas e infraestructuras on-premise, cloud e híbridas. Combino liderazgo técnico y operativo con redes, identidad, seguridad, virtualización, continuidad de negocio y desarrollo de soluciones que simplifican la gestión IT.
-
-IT professional focused on resilient infrastructure, secure operations, IT management, and practical automation. I build tools that address real-world challenges for IT teams.
-
-## 🚀 Portfolio de proyectos | Featured projects
+## Experiencia y resultados
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<h3>🌐 AutoMap-IT</h3>
-<p><a href="https://github.com/rify123/AutoMap-IT"><img src="https://img.shields.io/badge/NETWORK-DISCOVERY-0891B2?style=for-the-badge&logo=databricks&logoColor=white" alt="Network Discovery"></a></p>
-<p>Visibilidad y descubrimiento de infraestructura IT sin documentación.</p>
-<p><img src="https://img.shields.io/github/stars/rify123/AutoMap-IT?style=flat-square&color=0891B2" alt="Stars"> <img src="https://img.shields.io/github/forks/rify123/AutoMap-IT?style=flat-square" alt="Forks"></p>
-<a href="https://github.com/rify123/AutoMap-IT">Explorar repositorio →</a>
-</td>
-<td width="50%" valign="top">
-<h3>🔐 Portal de Administración AD 2.0</h3>
-<p><a href="https://github.com/rify123/Portal-de-Administraci-n-AD-Versi-n-2.0"><img src="https://img.shields.io/badge/IDENTITY-ADMINISTRATION-7C3AED?style=for-the-badge&logo=powershell" alt="Identity Administration"></a></p>
-<p>Usuarios, grupos, auditoría de políticas y avisos de contraseñas próximas a caducar.</p>
-<p><img src="https://img.shields.io/github/stars/rify123/Portal-de-Administraci-n-AD-Versi-n-2.0?style=flat-square&color=7C3AED" alt="Stars"> <img src="https://img.shields.io/github/forks/rify123/Portal-de-Administraci-n-AD-Versi-n-2.0?style=flat-square" alt="Forks"></p>
-<a href="https://github.com/rify123/Portal-de-Administraci-n-AD-Versi-n-2.0">Explorar repositorio →</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>💼 JobHunter Pro</h3>
-<p><a href="https://github.com/rify123/JobHunter-Pro"><img src="https://img.shields.io/badge/WINDOWS-JOB%20SEARCH%20%26%20ATS-2563EB?style=for-the-badge" alt="Windows Job Search and ATS"></a></p>
-<p>Búsqueda de empleo en España, filtros avanzados, mapa de ofertas y adaptación de CV con 12 plantillas ATS.</p>
-<p><img src="https://img.shields.io/badge/Access-Free%20application-059669?style=flat-square" alt="Free application"></p>
-<a href="https://github.com/rify123/JobHunter-Pro">Explorar repositorio →</a>
-</td>
-<td width="50%" valign="top">
-<h3>🖥️ InfraSight</h3>
-<p><img src="https://img.shields.io/badge/IT-INFRASTRUCTURE%20PLATFORM-059669?style=for-the-badge" alt="Infrastructure Platform"></p>
-<p>Gestión de infraestructura, inventario, monitorización, alertas e integración ITSM.</p>
-<p><img src="https://img.shields.io/badge/Status-In%20development-F59E0B?style=flat-square" alt="In development"></p>
-<strong>Proyecto en desarrollo</strong>
-</td>
+<td align="center" width="20%"><h3>19+ años</h3><sub>Experiencia IT</sub></td>
+<td align="center" width="20%"><h3>137 clientes</h3><sub>Gestión multicliente</sub></td>
+<td align="center" width="20%"><h3>6 técnicos</h3><sub>Coordinación de equipos</sub></td>
+<td align="center" width="20%"><h3>11 ubicaciones</h3><sub>9 tiendas y 2 sedes</sub></td>
+<td align="center" width="20%"><h3>Hasta 10 plantas</h3><sub>Cobertura industrial</sub></td>
 </tr>
 </table>
 
-## 🧰 Ecosistema tecnológico | Technology stack
+Profesional IT especializado en el diseño, administración y evolución de infraestructuras on-premise, cloud e híbridas. Combino liderazgo técnico y operativo con redes, identidad, seguridad, virtualización, continuidad de negocio y desarrollo de soluciones que simplifican la gestión IT.
 
-**Sistemas, identidad y cloud**
+## Proyectos destacados
 
-![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D4?style=for-the-badge) ![Active Directory](https://img.shields.io/badge/Active%20Directory-0A66C2?style=for-the-badge) ![Linux](https://img.shields.io/badge/Linux-20232A?style=for-the-badge&logo=linux&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge) ![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-D83B01?style=for-the-badge) ![Exchange](https://img.shields.io/badge/Exchange-0078D4?style=for-the-badge)
+<table>
+<tr><td width="50%" valign="top" align="left"><p align="center"><img src="assets/projects/automap.webp" width="120" alt="Ilustración de AutoMap-IT"></p><h3>AutoMap-IT</h3><p>Descubrimiento automático de dispositivos y mapas de red. Visibilidad de infraestructura IT sin documentación.</p><p><a href="https://github.com/rify123/AutoMap-IT"><b>Ver repositorio →</b></a></p></td><td width="50%" valign="top" align="left"><p align="center"><img src="assets/projects/ad.webp" width="120" alt="Ilustración de Portal de Administración AD 2.0"></p><h3>Portal de Administración AD 2.0</h3><p>Gestión de usuarios, grupos y avisos de contraseñas próximas a caducar; auditoría de políticas de Active Directory.</p><p><a href="https://github.com/rify123/Portal-de-Administraci-n-AD-Versi-n-2.0"><b>Ver repositorio →</b></a></p></td></tr>
+<tr><td width="50%" valign="top" align="left"><p align="center"><img src="assets/projects/jobhunter.webp" width="120" alt="Ilustración de JobHunter Pro"></p><h3>JobHunter Pro</h3><p>Aplicación gratuita para Windows: búsqueda de empleo en España, filtros, mapa de ofertas y adaptación de CV con 12 plantillas ATS.</p><p><a href="https://github.com/rify123/JobHunter-Pro"><b>Ver repositorio →</b></a></p></td><td width="50%" valign="top" align="left"><p align="center"><img src="assets/projects/infrasight.webp" width="120" alt="Ilustración de InfraSight"></p><h3>InfraSight</h3><p>Plataforma en desarrollo para inventario, monitorización de infraestructura, alertas, gestión IT e integración ITSM.</p><p><b>En desarrollo</b></p></td></tr>
+</table>
 
-**Virtualización, networking y seguridad**
+## Tecnologías
 
-![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware) ![Hyper V](https://img.shields.io/badge/Hyper--V-0078D4?style=for-the-badge) ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white) ![Cisco](https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white) ![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik) ![UniFi](https://img.shields.io/badge/UniFi-0559C9?style=for-the-badge&logo=ubiquiti) ![Fortinet](https://img.shields.io/badge/Fortinet-EE3124?style=for-the-badge&logo=fortinet) ![Sophos](https://img.shields.io/badge/Sophos-0F63AE?style=for-the-badge) ![Palo Alto](https://img.shields.io/badge/Palo%20Alto-F04E23?style=for-the-badge)
+**Cloud e identidad**
 
-**Operaciones, monitorización, backup y automatización**
+<table>
+<tr><td align="center" width="20%"><img src="assets/tech/microsoft-365.png" width="36" height="36" alt=""> <br><sub><b>Microsoft 365</b></sub></td><td align="center" width="20%"><img src="assets/tech/azure.png" width="36" height="36" alt=""> <br><sub><b>Azure</b></sub></td><td align="center" width="20%"><img src="assets/tech/entra-id.png" width="36" height="36" alt=""> <br><sub><b>Entra ID</b></sub></td><td align="center" width="20%"><img src="assets/tech/intune.png" width="36" height="36" alt=""> <br><sub><b>Intune</b></sub></td><td align="center" width="20%"><img src="assets/tech/exchange.png" width="36" height="36" alt=""> <br><sub><b>Exchange</b></sub></td></tr>
+</table>
 
-![GLPI](https://img.shields.io/badge/GLPI-2563EB?style=for-the-badge) ![Zabbix](https://img.shields.io/badge/Zabbix-D40000?style=for-the-badge) ![Veeam](https://img.shields.io/badge/Veeam-00B336?style=for-the-badge) ![Acronis](https://img.shields.io/badge/Acronis-0055CC?style=for-the-badge) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell) ![Bash](https://img.shields.io/badge/Bash-293239?style=for-the-badge&logo=gnubash) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb)
+MFA · Acceso condicional · Teams · SharePoint · OneDrive
 
-<details>
-<summary><b>Ver competencias completas | Full technical expertise</b></summary>
+**Sistemas**
 
-| Área | Competencias |
+<table>
+<tr><td align="center" width="20%"><img src="assets/tech/windows-server.png" width="36" height="36" alt=""> <br><sub><b>Windows Server</b></sub></td><td align="center" width="20%"><img src="assets/tech/active-directory.png" width="36" height="36" alt=""> <br><sub><b>Active Directory</b></sub></td><td align="center" width="20%"><img src="assets/tech/gpo.png" width="36" height="36" alt=""> <br><sub><b>GPO</b></sub></td><td align="center" width="20%"><img src="assets/tech/dns-dhcp.png" width="36" height="36" alt=""> <br><sub><b>DNS / DHCP</b></sub></td><td align="center" width="20%"><img src="assets/tech/linux.png" width="36" height="36" alt=""> <br><sub><b>Linux</b></sub></td></tr>
+</table>
+
+Windows Server 2008–2025 · DFS · SCCM / Configuration Manager · macOS · Ubuntu · Debian · CentOS · RHEL
+
+**Virtualización**
+
+<table>
+<tr><td align="center" width="33%"><img src="assets/tech/vmware.png" width="36" height="36" alt=""> <br><sub><b>VMware</b></sub></td><td align="center" width="33%"><img src="assets/tech/proxmox.png" width="36" height="36" alt=""> <br><sub><b>Proxmox</b></sub></td><td align="center" width="33%"><img src="assets/tech/hyper-v.png" width="36" height="36" alt=""> <br><sub><b>Hyper-V</b></sub></td></tr>
+</table>
+
+KVM · vCenter
+
+**Redes y seguridad**
+
+<table>
+<tr><td align="center" width="25%"><img src="assets/tech/cisco.png" width="36" height="36" alt=""> <br><sub><b>Cisco</b></sub></td><td align="center" width="25%"><img src="assets/tech/meraki.png" width="36" height="36" alt=""> <br><sub><b>Meraki</b></sub></td><td align="center" width="25%"><img src="assets/tech/mikrotik.png" width="36" height="36" alt=""> <br><sub><b>MikroTik</b></sub></td><td align="center" width="25%"><img src="assets/tech/unifi.png" width="36" height="36" alt=""> <br><sub><b>UniFi</b></sub></td></tr>
+<tr><td align="center" width="33%"><img src="assets/tech/fortinet.png" width="36" height="36" alt=""> <br><sub><b>Fortinet</b></sub></td><td align="center" width="33%"><img src="assets/tech/sophos.png" width="36" height="36" alt=""> <br><sub><b>Sophos</b></sub></td><td align="center" width="33%"><img src="assets/tech/palo-alto.png" width="36" height="36" alt=""> <br><sub><b>Palo Alto</b></sub></td></tr>
+</table>
+
+LAN / WAN · VLAN · VPN · Wi-Fi · SonicWall · DrayTek · CrowdStrike · D-Link · EDR / IDS / IPS
+
+**Operaciones IT**
+
+<table>
+<tr><td align="center" width="25%"><img src="assets/tech/veeam.png" width="36" height="36" alt=""> <br><sub><b>Veeam</b></sub></td><td align="center" width="25%"><img src="assets/tech/acronis.png" width="36" height="36" alt=""> <br><sub><b>Acronis</b></sub></td><td align="center" width="25%"><img src="assets/tech/glpi.png" width="36" height="36" alt=""> <br><sub><b>GLPI</b></sub></td><td align="center" width="25%"><img src="assets/tech/zabbix.png" width="36" height="36" alt=""> <br><sub><b>Zabbix</b></sub></td></tr>
+<tr><td align="center" width="25%"><img src="assets/tech/prtg.png" width="36" height="36" alt=""> <br><sub><b>PRTG</b></sub></td><td align="center" width="25%"><img src="assets/tech/nagios.png" width="36" height="36" alt=""> <br><sub><b>Nagios</b></sub></td><td align="center" width="25%"><img src="assets/tech/solarwinds.png" width="36" height="36" alt=""> <br><sub><b>SolarWinds</b></sub></td><td align="center" width="25%"><img src="assets/tech/3cx-sip.png" width="36" height="36" alt=""> <br><sub><b>3CX / SIP</b></sub></td></tr>
+</table>
+
+Synology · Wasabi · Backup · DRP / Disaster Recovery
+
+**Automatización**
+
+<table>
+<tr><td align="center" width="33%"><img src="assets/tech/powershell.png" width="36" height="36" alt=""> <br><sub><b>PowerShell</b></sub></td><td align="center" width="33%"><img src="assets/tech/bash.png" width="36" height="36" alt=""> <br><sub><b>Bash</b></sub></td><td align="center" width="33%"><img src="assets/tech/git.png" width="36" height="36" alt=""> <br><sub><b>Git</b></sub></td></tr>
+</table>
+
+Ansible · MySQL · MariaDB · PostgreSQL · SQL Server · Visual Basic / .NET
+
+
+## Certificaciones y formación
+
+| Formación | Entidad |
 |---|---|
-| Sistemas | Windows Server, AD, GPO, DNS, DHCP, DFS, Linux (Ubuntu, Debian, CentOS, RHEL) |
-| Cloud | Azure, Microsoft 365, Exchange local, híbrido y Online |
-| Virtualización | VMware, Hyper-V, Proxmox |
-| Redes | Cisco, Meraki, MikroTik, UniFi, LAN/WAN, VLAN, VPN, Wi-Fi |
-| Seguridad | Fortinet, Sophos, Palo Alto, seguridad perimetral |
-| Continuidad | Veeam, Acronis, backup y recuperación ante desastres |
-| Monitorización e ITSM | Zabbix, PRTG, Nagios, SolarWinds, GLPI |
-| Automatización y comunicaciones | PowerShell, Bash, 3CX, SIP |
+| D-Link Solutions Certified – Switching | D-Link |
+| Endpoint Security | Cisco Networking Academy |
+| Introduction to Cybersecurity | Cisco Networking Academy |
+| Apply AI at Work – Pathway Completion | OpenAI Academy |
+| AI Fluency: Framework and Foundations | Claude Academy |
+| Diploma en Lenguaje de Programación Visual Basic | CIPSA |
 
-</details>
+## Enfoque profesional
 
-## 🧭 Mi enfoque | Professional focus
+- **Infraestructura y Cloud:** disponibilidad, sistemas híbridos y gestión de identidades.
+- **Redes y ciberseguridad:** conectividad, seguridad perimetral y continuidad operativa.
+- **Automatización y gestión:** optimización de procesos, ITSM, monitorización y liderazgo de equipos.
 
-<div align="center">
+## Actividad en GitHub
 
-| 🛡️ Seguridad | ☁️ Infraestructura | ⚙️ Operaciones |
-| :---: | :---: | :---: |
-| Identidad y seguridad perimetral | Cloud, servidores y virtualización | ITSM, monitorización y automatización |
-| Protección y disponibilidad | Arquitecturas on-premise e híbridas | Mejora continua y gestión de equipos |
+[Ver contribuciones y actividad](https://github.com/rify123#js-contribution-activity) · [Explorar repositorios públicos](https://github.com/rify123?tab=repositories)
 
-</div>
+## Contacto
 
-## 📊 Actividad en GitHub | GitHub activity
-
-<div align="center">
-
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=rify123&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/rify123)
-
-[Ver el gráfico de contribuciones nativo de GitHub](https://github.com/rify123#js-contribution-activity)
-
-[![Public repos](https://img.shields.io/badge/View-Public%20repositories-0891B2?style=for-the-badge&logo=github)](https://github.com/rify123?tab=repositories)
-
-</div>
-
-## 🤝 Contacto | Let's connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aziz%20Arbiine-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aziz-arbiine)
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,100:08111F&height=85&section=footer" alt="" />
-
+[LinkedIn](https://www.linkedin.com/in/aziz-arbiine) · [Web profesional](https://rify123.github.io/) · [GitHub](https://github.com/rify123)
