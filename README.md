@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:08111F,50:163B59,100:0891B2&height=210&section=header&text=AZIZ%20ARBIINE%20ASNOUHI&fontColor=FFFFFF&fontSize=33&animation=fadeIn&desc=IT%20INFRASTRUCTURE%20%20%7C%20%20CLOUD%20%20%7C%20%20SECURITY&descSize=15&descAlignY=72" alt="Aziz Arbiine Asnouhi — Infrastructure, Cloud and Security" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:08111F,50:163B59,100:0891B2&height=210&section=header&text=AZIZ%20ARBIINE&fontColor=FFFFFF&fontSize=33&animation=fadeIn&desc=IT%20INFRASTRUCTURE%20%20%7C%20%20CLOUD%20%20%7C%20%20SECURITY&descSize=15&descAlignY=72" alt="Aziz Arbiine — Infrastructure, Cloud and Security" />
 
 [![AA IT](https://img.shields.io/badge/AA%20%7C%20IT-Engineering-0891B2?style=for-the-badge)](https://github.com/rify123)
 
@@ -119,3 +119,4 @@ IT professional focused on resilient infrastructure, secure operations, IT manag
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Aziz%20Arbiine-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aziz-arbiine)
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,100:08111F&height=85&section=footer" alt="" />
+
