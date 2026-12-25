@@ -118,7 +118,7 @@ IT professional focused on resilient infrastructure, secure operations, IT manag
 
 <div align="center">
 
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=rify123&show_icons=true&theme=default&hide_border=true&hide_rank=true&custom_title=Actividad%20de%20Aziz%20Arbiine)](https://github.com/rify123)
+<a href="https://github.com/rify123?tab=repositories"><img src="assets/github-activity.svg" width="720" alt="Actividad pública de GitHub: 5 repositorios, 11 estrellas y 5 forks (25/12/2026)" /></a>
 
 [Ver el gráfico de contribuciones nativo de GitHub](https://github.com/rify123#js-contribution-activity)
 
