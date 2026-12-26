@@ -63,17 +63,24 @@ IT professional focused on resilient infrastructure, secure operations, IT manag
 
 ## 🧰 Ecosistema tecnológico | Technology stack
 
-**Sistemas, identidad y cloud**
-
-![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D4?style=for-the-badge) ![Active Directory](https://img.shields.io/badge/Active%20Directory-0A66C2?style=for-the-badge) ![Linux](https://img.shields.io/badge/Linux-20232A?style=for-the-badge&logo=linux&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge) ![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-D83B01?style=for-the-badge) ![Exchange](https://img.shields.io/badge/Exchange-0078D4?style=for-the-badge) ![Entra ID](https://img.shields.io/badge/Entra%20ID-0078D4?style=for-the-badge) ![Intune](https://img.shields.io/badge/Intune-147DDF?style=for-the-badge)
-
-**Virtualización, networking y seguridad**
-
-![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware) ![Hyper V](https://img.shields.io/badge/Hyper--V-0078D4?style=for-the-badge) ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white) ![Cisco](https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white) ![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik) ![UniFi](https://img.shields.io/badge/UniFi-0559C9?style=for-the-badge&logo=ubiquiti) ![Fortinet](https://img.shields.io/badge/Fortinet-EE3124?style=for-the-badge&logo=fortinet) ![Sophos](https://img.shields.io/badge/Sophos-0F63AE?style=for-the-badge) ![Palo Alto](https://img.shields.io/badge/Palo%20Alto-F04E23?style=for-the-badge)
-
-**Operaciones, monitorización, backup y automatización**
-
-![GLPI](https://img.shields.io/badge/GLPI-2563EB?style=for-the-badge) ![Zabbix](https://img.shields.io/badge/Zabbix-D40000?style=for-the-badge) ![Veeam](https://img.shields.io/badge/Veeam-00B336?style=for-the-badge) ![Acronis](https://img.shields.io/badge/Acronis-0055CC?style=for-the-badge) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell) ![Bash](https://img.shields.io/badge/Bash-293239?style=for-the-badge&logo=gnubash) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb)
+<table>
+<tr>
+<td align="center" width="116" valign="middle"><img src="assets/technology/azure.png" width="42" height="42" alt=""><br><strong>Azure</strong></td>
+<td align="center" width="116" valign="middle"><img src="assets/technology/microsoft-365.png" width="42" height="42" alt=""><br><strong>Microsoft 365</strong></td>
+<td align="center" width="116" valign="middle"><img src="assets/technology/vmware.png" width="42" height="42" alt=""><br><strong>VMware</strong></td>
+<td align="center" width="116" valign="middle"><img src="assets/technology/proxmox.png" width="42" height="42" alt=""><br><strong>Proxmox</strong></td>
+<td align="center" width="116" valign="middle"><img src="assets/technology/cisco.png" width="42" height="42" alt=""><br><strong>Cisco</strong></td>
+<td align="center" width="116" valign="middle"><img src="assets/technology/fortinet.png" width="42" height="42" alt=""><br><strong>Fortinet</strong></td>
+</tr>
+<tr>
+<td align="center" width="116" valign="middle"><img src="assets/technology/veeam.png" width="42" height="42" alt=""><br><strong>Veeam</strong></td>
+<td align="center" width="116" valign="middle"><img src="assets/technology/zabbix.png" width="42" height="42" alt=""><br><strong>Zabbix</strong></td>
+<td align="center" width="116" valign="middle"><img src="assets/technology/glpi.png" width="42" height="42" alt=""><br><strong>GLPI</strong></td>
+<td align="center" width="116" valign="middle"><img src="assets/technology/linux.png" width="42" height="42" alt=""><br><strong>Linux</strong></td>
+<td align="center" width="116" valign="middle"><img src="assets/technology/git.png" width="42" height="42" alt=""><br><strong>Git</strong></td>
+<td align="center" width="116" valign="middle"><img src="assets/technology/mikrotik.png" width="42" height="42" alt=""><br><strong>MikroTik</strong></td>
+</tr>
+</table>
 
 <details>
 <summary><b>Ver competencias completas | Full technical expertise</b></summary>
@@ -87,7 +94,8 @@ IT professional focused on resilient infrastructure, secure operations, IT manag
 | Seguridad | Fortinet, Sophos, Palo Alto, seguridad perimetral |
 | Continuidad | Veeam, Acronis, backup y recuperación ante desastres |
 | Monitorización e ITSM | Zabbix, PRTG, Nagios, SolarWinds, GLPI |
-| Automatización y comunicaciones | PowerShell, Bash, 3CX, SIP |
+| Automatización y comunicaciones | PowerShell, Bash, Git, 3CX, SIP |
+| Bases de datos | MariaDB |
 
 </details>
 
