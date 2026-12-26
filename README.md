@@ -63,22 +63,90 @@ IT professional focused on resilient infrastructure, secure operations, IT manag
 
 ## 🧰 Ecosistema tecnológico | Technology stack
 
+**Sistemas operativos**
+
 <table>
 <tr>
-<td align="center" width="116" valign="middle"><img src="assets/technology/azure.png" width="42" height="42" alt=""><br><strong>Azure</strong></td>
-<td align="center" width="116" valign="middle"><img src="assets/technology/microsoft-365.png" width="42" height="42" alt=""><br><strong>Microsoft 365</strong></td>
-<td align="center" width="116" valign="middle"><img src="assets/technology/vmware.png" width="42" height="42" alt=""><br><strong>VMware</strong></td>
-<td align="center" width="116" valign="middle"><img src="assets/technology/proxmox.png" width="42" height="42" alt=""><br><strong>Proxmox</strong></td>
-<td align="center" width="116" valign="middle"><img src="assets/technology/cisco.png" width="42" height="42" alt=""><br><strong>Cisco</strong></td>
-<td align="center" width="116" valign="middle"><img src="assets/technology/fortinet.png" width="42" height="42" alt=""><br><strong>Fortinet</strong></td>
+<td align="center" width="105" valign="middle"><img src="assets/technology/windows.svg" width="42" height="42" alt=""><br><strong>Windows</strong></td>
+<td align="center" width="105" valign="middle"><img src="assets/technology/windows-server.png" width="42" height="42" alt=""><br><strong>Windows Server</strong></td>
+<td align="center" width="105" valign="middle"><img src="assets/technology/linux.png" width="42" height="42" alt=""><br><strong>Linux</strong></td>
+<td align="center" width="105" valign="middle"><img src="assets/technology/ubuntu.svg" width="42" height="42" alt=""><br><strong>Ubuntu</strong></td>
+<td align="center" width="105" valign="middle"><img src="assets/technology/debian.svg" width="42" height="42" alt=""><br><strong>Debian</strong></td>
+<td align="center" width="105" valign="middle"><img src="assets/technology/centos.svg" width="42" height="42" alt=""><br><strong>CentOS</strong></td>
+<td align="center" width="105" valign="middle"><img src="assets/technology/red-hat-enterprise-linux.svg" width="42" height="42" alt=""><br><strong>Red Hat (RHEL)</strong></td>
 </tr>
+</table>
+
+**Identidad y servicios de red Microsoft**
+
+<table>
 <tr>
-<td align="center" width="116" valign="middle"><img src="assets/technology/veeam.png" width="42" height="42" alt=""><br><strong>Veeam</strong></td>
-<td align="center" width="116" valign="middle"><img src="assets/technology/zabbix.png" width="42" height="42" alt=""><br><strong>Zabbix</strong></td>
-<td align="center" width="116" valign="middle"><img src="assets/technology/glpi.png" width="42" height="42" alt=""><br><strong>GLPI</strong></td>
-<td align="center" width="116" valign="middle"><img src="assets/technology/linux.png" width="42" height="42" alt=""><br><strong>Linux</strong></td>
-<td align="center" width="116" valign="middle"><img src="assets/technology/git.png" width="42" height="42" alt=""><br><strong>Git</strong></td>
-<td align="center" width="116" valign="middle"><img src="assets/technology/mikrotik.png" width="42" height="42" alt=""><br><strong>MikroTik</strong></td>
+<td align="center" width="105" valign="middle"><img src="assets/technology/active-directory.png" width="42" height="42" alt=""><br><strong>Active Directory</strong></td>
+<td align="center" width="105" valign="middle"><img src="assets/technology/gpo.png" width="42" height="42" alt=""><br><strong>GPO</strong></td>
+<td align="center" width="105" valign="middle"><img src="assets/technology/dns-dhcp.png" width="42" height="42" alt=""><br><strong>DNS / DHCP</strong></td>
+<td align="center" width="105" valign="middle"><img src="assets/technology/dfs.svg" width="42" height="42" alt=""><br><strong>DFS</strong></td>
+</tr>
+</table>
+
+**Cloud**
+
+<table>
+<tr>
+<td align="center" width="105" valign="middle"><img src="assets/technology/azure.png" width="42" height="42" alt=""><br><strong>Azure</strong></td>
+<td align="center" width="105" valign="middle"><img src="assets/technology/microsoft-365.png" width="42" height="42" alt=""><br><strong>Microsoft 365</strong></td>
+<td align="center" width="105" valign="middle"><img src="assets/technology/entra-id.png" width="42" height="42" alt=""><br><strong>Entra ID</strong></td>
+<td align="center" width="105" valign="middle"><img src="assets/technology/intune.png" width="42" height="42" alt=""><br><strong>Intune</strong></td>
+<td align="center" width="105" valign="middle"><img src="assets/technology/exchange.png" width="42" height="42" alt=""><br><strong>Exchange</strong></td>
+</tr>
+</table>
+
+**Virtualización**
+
+<table>
+<tr>
+<td align="center" width="105" valign="middle"><img src="assets/technology/vmware.png" width="42" height="42" alt=""><br><strong>VMware</strong></td>
+<td align="center" width="105" valign="middle"><img src="assets/technology/proxmox.png" width="42" height="42" alt=""><br><strong>Proxmox</strong></td>
+<td align="center" width="105" valign="middle"><img src="assets/technology/hyper-v.png" width="42" height="42" alt=""><br><strong>Hyper-V</strong></td>
+</tr>
+</table>
+
+**Redes y seguridad**
+
+<table>
+<tr>
+<td align="center" width="105" valign="middle"><img src="assets/technology/cisco.png" width="42" height="42" alt=""><br><strong>Cisco</strong></td>
+<td align="center" width="105" valign="middle"><img src="assets/technology/meraki.png" width="42" height="42" alt=""><br><strong>Meraki</strong></td>
+<td align="center" width="105" valign="middle"><img src="assets/technology/mikrotik.png" width="42" height="42" alt=""><br><strong>MikroTik</strong></td>
+<td align="center" width="105" valign="middle"><img src="assets/technology/unifi.png" width="42" height="42" alt=""><br><strong>UniFi</strong></td>
+<td align="center" width="105" valign="middle"><img src="assets/technology/fortinet.png" width="42" height="42" alt=""><br><strong>Fortinet</strong></td>
+<td align="center" width="105" valign="middle"><img src="assets/technology/sophos.png" width="42" height="42" alt=""><br><strong>Sophos</strong></td>
+<td align="center" width="105" valign="middle"><img src="assets/technology/palo-alto.png" width="42" height="42" alt=""><br><strong>Palo Alto</strong></td>
+</tr>
+</table>
+
+**Operaciones IT, monitorización y copias de seguridad**
+
+<table>
+<tr>
+<td align="center" width="105" valign="middle"><img src="assets/technology/veeam.png" width="42" height="42" alt=""><br><strong>Veeam</strong></td>
+<td align="center" width="105" valign="middle"><img src="assets/technology/acronis.png" width="42" height="42" alt=""><br><strong>Acronis</strong></td>
+<td align="center" width="105" valign="middle"><img src="assets/technology/glpi.png" width="42" height="42" alt=""><br><strong>GLPI</strong></td>
+<td align="center" width="105" valign="middle"><img src="assets/technology/zabbix.png" width="42" height="42" alt=""><br><strong>Zabbix</strong></td>
+<td align="center" width="105" valign="middle"><img src="assets/technology/prtg.png" width="42" height="42" alt=""><br><strong>PRTG</strong></td>
+<td align="center" width="105" valign="middle"><img src="assets/technology/nagios.png" width="42" height="42" alt=""><br><strong>Nagios</strong></td>
+<td align="center" width="105" valign="middle"><img src="assets/technology/solarwinds.png" width="42" height="42" alt=""><br><strong>SolarWinds</strong></td>
+</tr>
+</table>
+
+**Automatización, comunicaciones y bases de datos**
+
+<table>
+<tr>
+<td align="center" width="105" valign="middle"><img src="assets/technology/powershell.png" width="42" height="42" alt=""><br><strong>PowerShell</strong></td>
+<td align="center" width="105" valign="middle"><img src="assets/technology/bash.png" width="42" height="42" alt=""><br><strong>Bash</strong></td>
+<td align="center" width="105" valign="middle"><img src="assets/technology/git.png" width="42" height="42" alt=""><br><strong>Git</strong></td>
+<td align="center" width="105" valign="middle"><img src="assets/technology/3cx-sip.png" width="42" height="42" alt=""><br><strong>3CX / SIP</strong></td>
+<td align="center" width="105" valign="middle"><img src="assets/technology/mariadb.svg" width="42" height="42" alt=""><br><strong>MariaDB</strong></td>
 </tr>
 </table>
 
@@ -87,7 +155,7 @@ IT professional focused on resilient infrastructure, secure operations, IT manag
 
 | Área | Competencias |
 |---|---|
-| Sistemas | Windows Server, AD, GPO, DNS, DHCP, DFS, Linux (Ubuntu, Debian, CentOS, RHEL) |
+| Sistemas | Windows, Windows Server, AD, GPO, DNS, DHCP, DFS, Linux (Ubuntu, Debian, CentOS, RHEL) |
 | Cloud | Azure, Microsoft 365, Entra ID, Intune, Exchange local, híbrido y Online |
 | Virtualización | VMware, Hyper-V, Proxmox |
 | Redes | Cisco, Meraki, MikroTik, UniFi, LAN/WAN, VLAN, VPN, Wi-Fi |
